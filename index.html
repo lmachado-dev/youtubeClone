@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youtube Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <!--Header-->
+  <header
+    class="fixed top-0 right-0 left-0 bg-white z-50 px-4 py-2 flex items-center justify-between border-b border-gray-200">
+    <!--Menu Esquerdo-->
+    <div class="flex gap-4">
+      <button>
+        <i class="ri-menu-fill text-xl hover:bg-gray-100 cursor-pointer"></i>
+      </button>
+      <div class="flex items-center gap-1 cursor-pointer">
+        <i class="ri-youtube-fill text-4xl text-red-600"></i>
+        <span class="font-bold text-xl">Youtube</span>
+        <span class="text-xs text-gray-600">BR</span>
+      </div>
+    </div>
+    <!--Formulario Centro-->
+    <form class="flex-1 max-w-2xl mx-4 flex">
+      <input type="text" placeholder="Pesquisar" class="flex-1 px-4 border border-gray-300 rounded-l-full py-2"></input>
+      <button
+        class="px-6 py-1 bg-gray-50 hover:bg-gray-200 cursor-pointer border border-gray-300 rounded-r-full text-2xl">
+        <i class="ri-search-line"></i>
+      </button>
+      <button
+        class="px-2 mx-4 bg-gray-50 hover:bg-gray-200 border border-gray-300 rounded-full cursor-pointer text-2xl">
+        <i class="ri-mic-line"></i>
+      </button>
+    </form>
+    <!--Perfil Direita-->
+    <div class="flex items-center gap-2">
+      <button class="flex bg-gray-50 border border-gray-300 rounded-full p-2 hover:bg-gray-200 cursor-pointer">
+        <i class="ri-add-large-line px-1 text-xl"></i>
+        <p class="px-0.5">Criar</p>
+      </button>
+
+      <button>
+        <i class="ri-notification-2-line p-2 text-xl border border-transparent cursor-pointer hover:bg-gray-200 hover:rounded-full hover:border-gray-50"></i>
+      </button>
+
+      <button>
+        <p class="bg-blue-700 border cursor-pointer border-gray-300 rounded-full p-2 font-semibold text-white">LM</p>
+      </button>
+    </div>
+  </header>
+
+  <div class="flex pt-14">
+    <!--Menu Lateral-->
+    <aside class="fixed left-0 top-13 w-60 bg-white overflow-y-auto py-3">
+      <nav class="space-y-1">
+        <a href="#" class="flex items-center gap-6 px-6 py-2 bg-gray-300">
+          <i class="ri-home-2-fill"></i>
+          <span class="text-sm font-medium">Início</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-300">
+          <i class="ri-compass-line"></i>
+          <span class="text-sm">Explorar</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-300">
+          <i class="ri-play-list-2-line"></i>
+          <span class="text-sm">Inscrições</span>
+        </a>
+
+        <hr class="mx-6 my-3 text-gray-100">
+
+      </nav>
+    </aside>
+  </div>
+  
+  <main class="bg-gray-100 h-dvh">
+    <p>teste</p>
+  </main>
+</body>
+
+</html>
